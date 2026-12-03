@@ -1,0 +1,12 @@
+$kind: collection
+name: Electricity Time Series
+description: 'Run Create first to populate timeSeriesId, then Get, Update, and Delete. The filtered request uses UTC intervals.'
+variables:
+  - key: baseUrl
+    value: 'https://localhost:7292'
+  - key: timeSeriesId
+    value: '10000000-0000-0000-0000-000000000001'
+  - key: biddingZoneId
+    value: '00000000-0000-0000-0000-000000000001'
+  - key: destinationBiddingZoneId
+    value: '00000000-0000-0000-0000-000000000002'

@@ -1,0 +1,26 @@
+$kind: http-request
+method: POST
+url: '{{baseUrl}}/api/TimeSeries'
+order: 1000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "type": 0,
+      "biddingZoneId": "{{biddingZoneId}}",
+      "destinationBiddingZoneId": "{{destinationBiddingZoneId}}",
+      "unit": "MW",
+      "points": [
+        { "startTimeUtc": "2026-12-03T10:00:00Z", "endTimeUtc": "2026-12-03T11:00:00Z", "value": 125.5 },
+        { "startTimeUtc": "2026-12-03T11:00:00Z", "endTimeUtc": "2026-12-03T12:00:00Z", "value": 130.25 }
+      ]
+    }
+scripts:
+  - type: afterResponse
+    language: text/javascript
+    code: |-
+      if (pm.response.code === 201) {
+        pm.collectionVariables.set('timeSeriesId', pm.response.json().id);
+      }

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ElectricityMarket.Api/ElectricityMarket.Api/ElectricityMarket.Api.csproj" Id="a37e3a18-7036-48a4-9d14-eff37fe3d376" />
+    <Project Path="src/ElectricityMarket.Application/ElectricityMarket.Application/ElectricityMarket.Application.csproj" Id="74beeb88-ff8b-4c93-a186-5cacdc284224" />
+    <Project Path="src/ElectricityMarket.Domain/ElectricityMarket.Domain/ElectricityMarket.Domain.csproj" Id="d1b8194f-79af-4abd-8ea0-cc9c76d79018" />
+    <Project Path="src/ElectricityMarket.Infrastructure/ElectricityMarket.Infrastructure/ElectricityMarket.Infrastructure.csproj" Id="b79f0524-b48d-441f-b0ad-75625e847a15" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ElectricityMarket.Tests/ElectricityMarket.Tests.csproj" Id="649207b9-8317-407c-8224-069e000b38dd" />
+  </Folder>
+</Solution>

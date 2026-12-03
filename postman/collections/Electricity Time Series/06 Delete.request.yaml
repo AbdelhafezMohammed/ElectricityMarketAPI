@@ -1,4 +1,0 @@
-$kind: http-request
-method: DELETE
-url: '{{baseUrl}}/api/TimeSeries/{{timeSeriesId}}'
-order: 6000
